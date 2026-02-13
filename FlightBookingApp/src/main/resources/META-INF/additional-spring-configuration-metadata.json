@@ -1,0 +1,24 @@
+{
+  "properties": [
+    {
+      "name": "jwt.secret",
+      "type": "java.lang.String",
+      "description": "JWT Secret key"
+    },
+    {
+      "name": "jwt.expiration",
+      "type": "java.lang.Long",
+      "description": "JWT Token Expiration"
+    },
+    {
+      "name": "razorpay.key_id",
+      "type": "java.lang.String",
+      "description": "Razorpay API Key ID"
+    },
+    {
+      "name": "razorpay.key_secret",
+      "type": "java.lang.String",
+      "description": "Razorpay Secret Key"
+    }
+  ]
+}
